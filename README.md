@@ -2,7 +2,7 @@
 
 A full-stack appointment booking app for a barbershop. Customers sign up, pick a service and a free time slot, and manage their bookings, while the owner sees the daily schedule. An optional AI feature lets customers book in plain language, e.g. *"haircut and beard next Friday after 2pm"*.
 
-🔗 **Live demo:** [salon-booking-tau-ten.vercel.app](https://salon-booking-tau-ten.vercel.app)
+🔗 **Live demo:** Needs deployment
 
 ![Fade & Co. booking app](docs/screenshot.png)
 
